@@ -1,0 +1,22 @@
+{
+  "historical_check_date": "2026-10-22",
+  "portfolio_review_date": "2026-12-17",
+  "source": "Private archived before/after JSON results; sanitized summary",
+  "php_url_checks": {
+    "count": 15,
+    "all_http_status": 403,
+    "all_command_exit_codes": 0
+  },
+  "static_resource_checks": {
+    "count": 8,
+    "all_before_and_after_http_status": 200,
+    "all_before_and_after_sha256_equal": true
+  },
+  "optional_php_endpoint": {
+    "before_http_status": 503,
+    "after_http_status": 403
+  },
+  "runtime_upgrade_verified": false,
+  "server_patch_or_worker_restart_verified": false,
+  "new_production_checks_performed_for_portfolio": false
+}
